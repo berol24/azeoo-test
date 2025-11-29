@@ -1,0 +1,26 @@
+name: flutter_sdk
+description: AZEOO Flutter SDK for user profile
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.4.0
+  riverpod: ^2.5.1
+  go_router: ^14.0.1
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.2
+  cached_network_image: ^3.3.1
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.8
+  freezed: ^2.4.7
+  json_serializable: ^6.7.1
